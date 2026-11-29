@@ -1,0 +1,55 @@
+variable	label	group	description
+hval	Whale	Traditional diet (meat&fish)	Whale meat
+ammassat	Capelin	Traditional diet (meat&fish)	Capelin (ammassat)
+rensdyr_moskus	Reindeer, muskox	Traditional diet (meat&fish)	Reindeer or muskox meat
+mattak	Mattak	Traditional diet (meat&fish)	Whale skin with blubber
+torsk	Cod	Traditional diet (meat&fish)	Cod
+sæl	Seal	Traditional diet (meat&fish)	Seal meat
+spæk	Blubber	Traditional diet (meat&fish)	Blubber (seal/whale fat)
+hellefisk	Halibut	Traditional diet (meat&fish)	Greenland halibut
+andenfisk	Other fish	Traditional diet (meat&fish)	Other fish
+tørret_fisk_og_kød	Dried fish or meat	Traditional diet (meat&fish)	Dried fish or meat
+ørred	Trout	Traditional diet (meat&fish)	Trout / Arctic char
+fuglevildt	Game birds	Traditional diet (meat&fish)	Game birds
+oksekød	Beef	Other meat&fish	Beef
+lam	Lamb	Other meat&fish	Lamb
+fiskepålæg	Fish spreads	Other meat&fish	Fish spreads / sandwich toppings
+svinekød	Pork	Other meat&fish	Pork
+kødpålæg	Cold cuts	Other meat&fish	Cold cuts (meat sandwich toppings)
+fjerkræ	Poultry	Other meat&fish	Poultry
+Dairy_products	Milk products	Dairy	Milk products
+ost	Cheese	Dairy	Cheese
+chips	Chips	Fast food	Chips
+færdigretter	Ready to eat dishes	Fast food	Ready-to-eat dishes
+pommesfrites	French fries	Fast food	French fries
+pizza_burger	Pizza, burger	Fast food	Pizza and burgers
+rugbrød	Rye bread	Grains	Rye bread
+morgenmadsprodukter	Breakfast cereals	Grains	Breakfast cereals
+franskbrød	Wheat bread	Grains	White/wheat bread
+ris	Rice	Grains	Rice
+havregrød	Oats oatmeal	Grains	Oatmeal / porridge
+pasta	Pasta	Grains	Pasta
+kartofler	Potatoes	Fruits and Vegetables	Potatoes
+gulerødder	Carrots	Fruits and Vegetables	Carrots
+kål	Cruciferous vegetables	Fruits and Vegetables	Cabbage / cruciferous vegetables
+blandedegrøntsager	Mixed vegetables	Fruits and Vegetables	Mixed vegetables
+tomat	Tomatoes	Fruits and Vegetables	Tomatoes
+andenfriskfrugt	Other fruit	Fruits and Vegetables	Other fresh fruit
+æbler_pærer_bananer	Apple pear banana	Fruits and Vegetables	Apples, pears, bananas
+bær	Berries	Fruits and Vegetables	Berries
+appelsiner_grapefrugt	Oranges grapefruit	Fruits and Vegetables	Oranges, grapefruit
+frugtjuice	Fruit juice	Fruits and Vegetables	Fruit juice
+slik	Candy chocolate	Sweets	Candy and chocolate
+saftevand	Cordial	Sweets	Cordial / squash
+sodavand	Soft drinks	Sweets	Soft drinks
+sukkerikaffeogte	Sugar in coffee/tea	Sweets	Sugar in coffee or tea
+kage	Cakes pastries	Sweets	Cakes and pastries
+Coffee_cups_daily	Coffee cups daily	Coffee	Cups of coffee per day
+INUadmix	Ancestry	Ancestry	Proportion Greenlandic Inuit genetic ancestry (0 = European, 1 = Inuit)
+sex	Sex	Sex	Sex (coded 1/2)
+age	Age	Age	Age in years
+bmi	BMI	BMI	Body mass index (kg/m2)
+LCT	LCT	unused	Lactase persistence genotype (not used in the variance partition)
+SI	SI	unused	Sucrase-isomaltase genotype (its own predictor group, SI)
+location_cat	Location	unused	Sampling location, 17 levels (grouped into urbanicity by data/location_type.tsv)
+sample_month	Sample month	unused	Month of sampling (not used)

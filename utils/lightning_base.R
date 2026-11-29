@@ -342,7 +342,9 @@ tree_df_lightning_plot <- function(tree_df, p_term_threshold=0.05, p_term="p.val
   tree_df$mean_abun <- ifelse(tree_df$mean_abun > trunc_abun_up, trunc_abun_up, tree_df$mean_abun)
   tree_df$ewidth <- scale_size_continuous( log10(tree_df$mean_abun + tree_df$mean_abun[tree_df$mean_abun > 0] / 10), vrange = c(1, 4))
   tree_df$nsize <- scale_size_continuous( log10(tree_df$mean_abun + tree_df$mean_abun[tree_df$mean_abun > 0] / 10), vrange = c(1, 4))
-  size_legend <- scale_size_continuous(log10(c(0.001, 0.005, 0.05, 0.5)), vrange = c(1, 4))
+  # legend dots on the same scale as the tree (originally scaled 0.001-0.5 on their own, so tree dots looked larger)
+  logab_range <- range(log10(tree_df$mean_abun + tree_df$mean_abun[tree_df$mean_abun > 0] / 10))
+  size_legend <- 1 + 3 * (log10(c(0.001, 0.005, 0.05, 0.5) * 1.1) - logab_range[1]) / diff(logab_range)
   sizelabels <- c(0.001, 0.005, 0.05, ">0.5")
 
   tree_df$logP_signed <- ifelse(tree_df$estimate >= 0, abs(log10(tree_df[[p_term]])), -abs(log10(tree_df[[p_term]])))

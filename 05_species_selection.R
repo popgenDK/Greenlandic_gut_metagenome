@@ -10,7 +10,7 @@ metadata <- readRDS("metadata.rds") # This is the sample metadata file, includin
 # The following tow inputs are merged bacterial relative abundance (fraction nunber, 0 to 1) from Kraken2+Bracken or MetaPhlAn. Rows are taxonomy ID, columns are sample ID.
 kraken <- as.matrix(readRDS("kraken_profile.all_sample.species.fraction.rds"))
 metaphlan <- as.matrix(readRDS("metaphlan_profile.all_sample.species.fraction.rds"))
-groups <- c("Tol_grp", "SI_grp", "LCT_grp")
+groups <- c("SIP_LP", "SINP", "SIP_LNP") # Ref, SI and LCT genotype groups (metadata$plot_category)
 
 # ====================================
 # ===== Step: Calculate prevalence and mean abundance in matched libraries

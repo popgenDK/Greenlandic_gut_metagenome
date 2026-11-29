@@ -29,7 +29,7 @@ fastp -i ${R1} -I ${R2} -o "$OUT/1.trim.fq.gz" -O "$OUT/2.trim.fq.gz"  -l 50 -q 
 # ===== Step: Collect names with at least 100 non-softclipped bases
 # ====================================
 # how we define the mapped reads: the read should have mapped flag (unmapped reads have qlen==0), and soft clip should not be longer than 50 (we have 150bp read length) 
-samtools view -e 'qlen-sclen>=100' -S -h "$OUT/all.bam" | samtools collate -u -O - | samtools vikew -S | awk '{print $1}' |uniq > "$OUT/host.names"
+samtools view -e 'qlen-sclen>=100' -S -h "$OUT/all.bam" | samtools collate -u -O - | samtools view -S | awk '{print $1}' |uniq > "$OUT/host.names"
 
 # ====================================
 # ===== Step: Exclude both mates and export non-human reads

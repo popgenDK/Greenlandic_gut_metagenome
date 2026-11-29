@@ -6,7 +6,7 @@ metadata <- readRDS("metadata.rds")  # all sample information including sex, age
 abundance <- as.matrix(readRDS("abundance.rds")) # selected bacteria abundance in all individuals
 taxa <- c(taxid_1685 = "B. breve", taxid_216816 = "B. longum",
           taxid_1680 = "B. adolescentis", taxid_1681 = "B. bifidum")
-groups <- c("Tol_grp", "SI_grp", "LCT_grp")
+groups <- c("SIP_LP", "SINP", "SIP_LNP") # Ref, SI and LCT genotype groups (metadata$plot_category)
 colors <- setNames(c("#59a14f", "#e15759", "#4e79a7"), groups)
 labels <- expression(Ref[grp], SI[grp], LCT[grp])
 

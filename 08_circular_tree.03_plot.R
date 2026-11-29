@@ -13,7 +13,7 @@ if (mode == "plot") {
   abundance <- as.matrix(readRDS("abundance.rds"))
   # Selected Kraken2 genus, family and phylum matrices, normalized within rank.
   profiles <- c(list(Species = abundance), readRDS("tree_higher_rank_abundance.rds")[c("Genus", "Family", "Phylum")])
-  variants <- c(SI = "chr3:165069176:CCT:C", LCT = "chr2:135851076:G:A") # the LCT SNP might have been flipped and renamed
+  variants <- c(SI = "chr3:165069176:CCT:C", LCT = "chr2:135851076:G:A.FLIP") # as in 08_circular_tree.01_prepare.R (LCT recoded in the flipped PLINK file)
 
   # Retained ranks from the Kraken2 NCBI lineage, with label prefixes p__/f__/g__/s__.
   # Columns: node, parent (0 for phyla), rank, label.

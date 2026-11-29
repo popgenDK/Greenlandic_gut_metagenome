@@ -1,8 +1,8 @@
 #!/usr/bin/env Rscript
 
-# Fit the archived species-level single-food models and generate the Fig. 6 panels.
-# Rscript 16_variance_partition_food_single.R
-# Rscript 16_variance_partition_food_single.R plot [lm_assoc_food_EUadmix.krak.rds]
+# Fit the archived species-level single-food models and generate the Figure 6D panels.
+# Rscript 16_variance_partition.06_food_single.R
+# Rscript 16_variance_partition.06_food_single.R plot [lm_assoc_food_EUadmix.krak.rds]
 #
 # Model inputs:
 # - single_food_metadata.rds is the original no-SI GR metadata_GR object,

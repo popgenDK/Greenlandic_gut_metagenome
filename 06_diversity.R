@@ -33,5 +33,8 @@ abundance <- abundance[tree$tip.label, , drop = FALSE]
 # ===== Step: Calculate weighted UniFrac distances and principal coordinates
 # ====================================
 distances <- rbiom::beta.div(abundance, tree = tree, method = "unifrac", weighted = TRUE)
-saveRDS(list(shannon = shannon, distances = distances, pcoa = ape::pcoa(as.matrix(distances))),
+# pcoa: all 684 samples (Fig. 3C); pcoa_survey: the 655 population-survey samples only (Fig. 1D, Fig. S10)
+survey <- metadata$fastqID[metadata$Project == "GR"]
+saveRDS(list(shannon = shannon, distances = distances, pcoa = ape::pcoa(as.matrix(distances)),
+             pcoa_survey = ape::pcoa(as.matrix(distances)[survey, survey])),
         "diversity.rds")

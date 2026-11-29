@@ -3,6 +3,10 @@
 # ===== Inputs
 source("utils/abundance_transforms.R")
 source("utils/gemma_inputs.R")
+out <- Sys.getenv("GWAS_OUT", "mgwas_output") # use the same folder as `out` in 07_gwas.02_GEMMA.sh
+bfile <- Sys.getenv("GWAS_BFILE", "plink_file") # the PLINK genotypes, as `bfile` in 07_gwas.02_GEMMA.sh
+fam <- data.table::fread(paste0(bfile, ".fam"), data.table = FALSE, colClasses = "character")
+stopifnot(!anyDuplicated(fam[[2]]))
 metadata <- readRDS("metadata.rds")
 abundance <- as.matrix(readRDS("kraken_profile.all_sample.species.fraction.rds"))
 
